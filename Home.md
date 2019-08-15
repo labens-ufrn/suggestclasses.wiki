@@ -15,16 +15,20 @@ O sistema **SuggestClasses** terá o cadastro de sugestões de horários para tu
   * uma turma é de um componente curricular;
   * uma turma tem um ou mais professores;
   * uma turma tem uma ou mais salas;
-  * o horário da turma é formado por dias de semanas e horários de aulas;
+  * uma turma tem vários horários de aulas;
+* Manter o cadastro de Horários de Aula;
+  * um horário tem: 
+    * um dia de semana, um turno, uma ordem (ordenação/identificador);
+    * uma hora de início, uma hora de final;
 * Manter o cadastro de Sugestões de Horário de Turma;
   * uma sugestão de horário é de uma turma;
   * uma sugestão de horário tem um horário de turma;
 * Manter um cadastro de Centros
   * Um centro tem código, nome, sigla, endereço e site.
+* Manter um cadastro de Departamentos
+  * Um departamento tem código, nome, sigla, endereço e site.
 * Manter o cadastro de Salas;
   * uma sala tem um número, um nome, capacidade, tamanho, bloco;
-* Manter o cadastro de Horários de Aula;
-  * um horário tem: uma ordem (ordenação/identificador), um turno, uma hora de início, uma hora de finalização;
 * Manter o cadastro de professores;
   * um professor tem: matrícula, nome, e-mail, telefone, área?
 * Manter o cadastro de alunos;
