@@ -7,9 +7,9 @@ O sistema **SuggestClasses** terá o cadastro de sugestões de horários para tu
 * Manter cadastro de Componentes Curriculares;
   * um componente curricular é de um tipo de componente;
   * um componente curricular tem:
-  * código, nome, ementa, departamento, carga horária e modalidade;
-  * equivalências e requisitos com outros componentes; 
-  * data de criação.
+    * código, nome, ementa, departamento, carga horária e modalidade;
+    * equivalências e requisitos com outros componentes; 
+    * data de criação.
 * Manter cadastro de Turmas;
   * uma turma tem: código, professor, sala e horários (horário da turma);
   * uma turma é de um componente curricular;
@@ -19,6 +19,8 @@ O sistema **SuggestClasses** terá o cadastro de sugestões de horários para tu
 * Manter o cadastro de Sugestões de Horário de Turma;
   * uma sugestão de horário é de uma turma;
   * uma sugestão de horário tem um horário de turma;
+* Manter um cadastro de Centros
+  * Um centro tem código, nome, sigla, endereço e site.
 * Manter o cadastro de Salas;
   * uma sala tem um número, um nome, capacidade, tamanho, bloco;
 * Manter o cadastro de Horários de Aula;
