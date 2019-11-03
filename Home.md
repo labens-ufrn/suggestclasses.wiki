@@ -44,6 +44,13 @@ O sistema **SuggestClasses** terá o cadastro de sugestões de horários para tu
   * uma estrutura curricular é organizada em períodos;
   * cada período contém um conjunto de componentes curriculares;
   * componentes curriculares podem ser obrigatórios, opcionais ou eletivos;
+* Manter Organização Curricular:
+ * uma organização curricular tem id_curriculo_componente;
+ * estrutura curricular;
+ * componente curricular;
+ * semestre
+ * tipo_vinculo
+ * nível
 
 # Modelo Entidade-Relacionamento
 
